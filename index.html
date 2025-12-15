@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estúdio Criativo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+
+<style>
+/* =======================
+   VARIÁVEIS
+======================= */
+:root{
+  --dark:#0B0F14;
+  --surface:#111823;
+  --border:#1C2533;
+  --blue:#1FB6FF;
+  --blue-soft:#E6F6FF;
+  --gray:#9AA4B2;
+  --white:#FFFFFF;
+  --radius:22px;
+}
+
+/* =======================
+   RESET
+======================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+}
+
+body{
+  background:var(--dark);
+  color:var(--white);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* =======================
+   CONTAINER
+======================= */
+.wrapper{
+  max-width:1320px;
+  margin:auto;
+  padding:40px 24px 80px;
+}
+
+/* =======================
+   HEADER
+======================= */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:48px;
+}
+
+.logo{
+  font-weight:900;
+  font-size:20px;
+  letter-spacing:1px;
+}
+
+.tag{
+  color:var(--gray);
+  font-size:14px;
+}
+
+/* =======================
+   HERO
+======================= */
+.hero{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  overflow:hidden;
+  margin-bottom:64px;
+}
+
+.hero img{
+  width:100%;
+  display:block;
+}
+
+.hero-text{
+  padding:40px;
+}
+
+.hero-text h1{
+  font-size:56px;
+  font-weight:900;
+  line-height:1.1;
+}
+
+.hero-text p{
+  margin-top:16px;
+  color:var(--gray);
+  max-width:680px;
+  font-size:16px;
+}
+
+/* =======================
+   GRID EDITORIAL
+======================= */
+.editorial{
+  display:grid;
+  grid-template-columns:2fr 3fr;
+  gap:40px;
+}
+
+/* =======================
+   COLUNA ESQUERDA
+======================= */
+.left{
+  display:grid;
+  grid-template-rows:auto 1fr;
+  gap:32px;
+}
+
+.service{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:32px;
+  transition:.4s;
+}
+
+.service:hover{
+  border-color:var(--blue);
+  transform:translateY(-4px);
+}
+
+.service h2{
+  font-size:24px;
+  margin-bottom:8px;
+}
+
+.service span{
+  color:var(--gray);
+  font-size:14px;
+}
+
+/* =======================
+   LISTA DE PRODUTOS
+======================= */
+.products{
+  display:grid;
+  gap:20px;
+}
+
+.product{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:24px;
+  background:rgba(255,255,255,0.02);
+  border-radius:16px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.product:hover{
+  background:rgba(31,182,255,0.08);
+}
+
+.product strong{
+  font-size:16px;
+}
+
+.product small{
+  color:var(--gray);
+  font-size:13px;
+}
+
+/* =======================
+   COLUNA DIREITA
+======================= */
+.right{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:40px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+
+.preview{
+  flex:1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:72px;
+  font-weight:900;
+  color:var(--blue);
+}
+
+.preview-text{
+  margin-top:24px;
+  color:var(--gray);
+  text-align:center;
+}
+
+/* =======================
+   GRID INFERIOR
+======================= */
+.bottom{
+  margin-top:64px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+
+.card{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:32px;
+  transition:.3s;
+}
+
+.card:hover{
+  border-color:var(--blue);
+}
+
+.card h3{
+  margin-bottom:8px;
+}
+
+.card p{
+  color:var(--gray);
+  font-size:14px;
+}
+
+/* =======================
+   FOOTER
+======================= */
+footer{
+  margin-top:80px;
+  text-align:center;
+  color:var(--gray);
+  font-size:13px;
+}
+
+/* =======================
+   RESPONSIVO
+======================= */
+@media(max-width:1024px){
+  .hero-text h1{font-size:42px;}
+  .editorial{grid-template-columns:1fr;}
+  .bottom{grid-template-columns:1fr;}
+}
+
+@media(max-width:600px){
+  .hero-text{padding:24px;}
+  .hero-text h1{font-size:32px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<header>
+  <div class="logo">ESTÚDIO</div>
+  <div class="tag">Design • Branding • Conteúdo</div>
+</header>
+
+<section class="hero">
+  <img src="banner.png" alt="Banner">
+  <div class="hero-text">
+    <h1>Design com clareza,<br>impacto e elegância</h1>
+    <p>Criamos soluções visuais modernas para marcas que valorizam estética, estratégia e presença profissional.</p>
+  </div>
+</section>
+
+<section class="editorial">
+
+  <div class="left">
+    <div class="service">
+      <h2>Serviços Criativos</h2>
+      <span>Todos em um só lugar</span>
+    </div>
+
+    <div class="products">
+      <div class="product" onclick="select(1,'Identidade Visual')">
+        <strong>01 — Identidade Visual</strong>
+        <small>Branding completo</small>
+      </div>
+      <div class="product" onclick="select(2,'Logo')">
+        <strong>02 — Logo</strong>
+        <small>Símbolo e conceito</small>
+      </div>
+      <div class="product" onclick="select(3,'Estampa')">
+        <strong>03 — Estampa</strong>
+        <small>Design aplicado</small>
+      </div>
+      <div class="product" onclick="select(4,'Post para Redes')">
+        <strong>04 — Post</strong>
+        <small>Conteúdo social</small>
+      </div>
+      <div class="product" onclick="select(5,'Carrossel')">
+        <strong>05 — Carrossel</strong>
+        <small>Storytelling visual</small>
+      </div>
+      <div class="product" onclick="select(6,'Anúncio')">
+        <strong>06 — Anúncio</strong>
+        <small>Performance e estética</small>
+      </div>
+      <div class="product" onclick="select(7,'Vídeo')">
+        <strong>07 — Vídeo</strong>
+        <small>Motion e edição</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="right">
+    <div class="preview" id="preview">01</div>
+    <div class="preview-text" id="previewText">Identidade Visual</div>
+  </div>
+
+</section>
+
+<section class="bottom">
+  <div class="card">
+    <h3>Estética moderna</h3>
+    <p>Design limpo, tipografia forte e grids bem definidos.</p>
+  </div>
+  <div class="card">
+    <h3>Foco estratégico</h3>
+    <p>Visual pensado para comunicar valor e posicionamento.</p>
+  </div>
+  <div class="card">
+    <h3>Entrega profissional</h3>
+    <p>Arquivos organizados, prontos para uso real.</p>
+  </div>
+</section>
+
+<footer>
+  © 2025 — Estúdio Criativo
+</footer>
+
+</div>
+
+<script>
+function select(num,text){
+  document.getElementById('preview').innerText = num.toString().padStart(2,'0');
+  document.getElementById('previewText').innerText = text;
+}
+</script>
+
+</body>
+</html>
